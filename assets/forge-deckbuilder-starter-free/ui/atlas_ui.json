@@ -1,0 +1,195 @@
+{
+ "image": "atlas_ui.png",
+ "scale": 1,
+ "frames": {
+  "panel_stone": {
+   "x": 2,
+   "y": 2,
+   "w": 32,
+   "h": 32,
+   "nine_slice": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  "node_current": {
+   "x": 36,
+   "y": 2,
+   "w": 28,
+   "h": 28,
+   "nine_slice": null
+  },
+  "node_done": {
+   "x": 66,
+   "y": 2,
+   "w": 28,
+   "h": 28,
+   "nine_slice": null
+  },
+  "node_hover": {
+   "x": 96,
+   "y": 2,
+   "w": 28,
+   "h": 28,
+   "nine_slice": null
+  },
+  "node_normal": {
+   "x": 126,
+   "y": 2,
+   "w": 28,
+   "h": 28,
+   "nine_slice": null
+  },
+  "intent_bubble": {
+   "x": 156,
+   "y": 2,
+   "w": 30,
+   "h": 26,
+   "nine_slice": null
+  },
+  "orb_empty": {
+   "x": 188,
+   "y": 2,
+   "w": 24,
+   "h": 24,
+   "nine_slice": null
+  },
+  "orb_energy": {
+   "x": 214,
+   "y": 2,
+   "w": 24,
+   "h": 24,
+   "nine_slice": null
+  },
+  "tooltip": {
+   "x": 2,
+   "y": 36,
+   "w": 24,
+   "h": 24,
+   "nine_slice": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "button_ember_disabled": {
+   "x": 28,
+   "y": 36,
+   "w": 48,
+   "h": 18,
+   "nine_slice": [
+    4,
+    4,
+    4,
+    6
+   ]
+  },
+  "button_ember_hover": {
+   "x": 78,
+   "y": 36,
+   "w": 48,
+   "h": 18,
+   "nine_slice": [
+    4,
+    4,
+    4,
+    6
+   ]
+  },
+  "button_ember_normal": {
+   "x": 128,
+   "y": 36,
+   "w": 48,
+   "h": 18,
+   "nine_slice": [
+    4,
+    4,
+    4,
+    6
+   ]
+  },
+  "button_ember_pressed": {
+   "x": 178,
+   "y": 36,
+   "w": 48,
+   "h": 18,
+   "nine_slice": [
+    4,
+    4,
+    4,
+    6
+   ]
+  },
+  "target_arrow": {
+   "x": 228,
+   "y": 36,
+   "w": 16,
+   "h": 16,
+   "nine_slice": null
+  },
+  "gauge_cold": {
+   "x": 246,
+   "y": 36,
+   "w": 8,
+   "h": 12,
+   "nine_slice": null
+  },
+  "gauge_empty": {
+   "x": 2,
+   "y": 62,
+   "w": 8,
+   "h": 12,
+   "nine_slice": null
+  },
+  "gauge_hot": {
+   "x": 12,
+   "y": 62,
+   "w": 8,
+   "h": 12,
+   "nine_slice": null
+  },
+  "gauge_warm": {
+   "x": 22,
+   "y": 62,
+   "w": 8,
+   "h": 12,
+   "nine_slice": null
+  },
+  "bar_frame": {
+   "x": 32,
+   "y": 62,
+   "w": 64,
+   "h": 9,
+   "nine_slice": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "target_dot": {
+   "x": 98,
+   "y": 62,
+   "w": 8,
+   "h": 8,
+   "nine_slice": null
+  },
+  "bar_fill_block": {
+   "x": 108,
+   "y": 62,
+   "w": 60,
+   "h": 5,
+   "nine_slice": null
+  },
+  "bar_fill_hp": {
+   "x": 170,
+   "y": 62,
+   "w": 60,
+   "h": 5,
+   "nine_slice": null
+  }
+ }
+}

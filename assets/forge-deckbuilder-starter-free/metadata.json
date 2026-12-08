@@ -1,0 +1,33 @@
+{
+ "version": "0.1.0",
+ "images": 67,
+ "icons": 24,
+ "ui_parts": 22,
+ "card_images": 21,
+ "fonts": [
+  "Forge Sans",
+  "Ember Tiny"
+ ],
+ "ttf": true,
+ "sfx": 32,
+ "music": [
+  {
+   "file": "map_embers",
+   "title": "Embers on the Road",
+   "use": "map / menu",
+   "bpm": 96,
+   "bars": 16,
+   "seconds": 40.0,
+   "loops": true
+  }
+ ],
+ "contents": [
+  "5 card frames (one per card type, common rarity) + 5 without labels, 5 art backdrops, 2 card backs, 2 cost gems, 2 glows",
+  "24 card-game icons (16x16)",
+  "22 battle UI parts (button with 4 states, panel, tooltip, bars, gauge cells, map badges, orb, target arrow)",
+  "Every image at 1x, 2x and 4x, plus atlases with JSON",
+  "2 pixel fonts (Forge Sans, Ember Tiny) as TTF and BMFont",
+  "32 sound effects, WAV + OGG",
+  "1 seamless music loop (Embers on the Road, 40 s)"
+ ]
+}

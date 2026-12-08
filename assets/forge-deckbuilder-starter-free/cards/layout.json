@@ -1,0 +1,43 @@
+{
+ "card": [
+  88,
+  124
+ ],
+ "title": [
+  5,
+  5,
+  78,
+  13
+ ],
+ "art": [
+  6,
+  20,
+  76,
+  40
+ ],
+ "text": [
+  6,
+  70,
+  76,
+  48
+ ],
+ "gem": [
+  1,
+  14,
+  17,
+  17
+ ],
+ "types": [
+  "attack",
+  "skill",
+  "power",
+  "item",
+  "curse"
+ ],
+ "rarities": [
+  "common",
+  "uncommon",
+  "rare",
+  "legendary"
+ ]
+}

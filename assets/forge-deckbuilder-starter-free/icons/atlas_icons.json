@@ -1,0 +1,150 @@
+{
+ "image": "atlas_icons.png",
+ "scale": 1,
+ "frames": {
+  "action_end_turn": {
+   "x": 2,
+   "y": 2,
+   "w": 16,
+   "h": 16
+  },
+  "intent_attack": {
+   "x": 20,
+   "y": 2,
+   "w": 16,
+   "h": 16
+  },
+  "intent_buff": {
+   "x": 38,
+   "y": 2,
+   "w": 16,
+   "h": 16
+  },
+  "intent_debuff": {
+   "x": 56,
+   "y": 2,
+   "w": 16,
+   "h": 16
+  },
+  "intent_defend": {
+   "x": 74,
+   "y": 2,
+   "w": 16,
+   "h": 16
+  },
+  "intent_unknown": {
+   "x": 92,
+   "y": 2,
+   "w": 16,
+   "h": 16
+  },
+  "map_boss": {
+   "x": 2,
+   "y": 20,
+   "w": 16,
+   "h": 16
+  },
+  "map_elite": {
+   "x": 20,
+   "y": 20,
+   "w": 16,
+   "h": 16
+  },
+  "map_fight": {
+   "x": 38,
+   "y": 20,
+   "w": 16,
+   "h": 16
+  },
+  "map_rest": {
+   "x": 56,
+   "y": 20,
+   "w": 16,
+   "h": 16
+  },
+  "map_shop": {
+   "x": 74,
+   "y": 20,
+   "w": 16,
+   "h": 16
+  },
+  "resource_card": {
+   "x": 92,
+   "y": 20,
+   "w": 16,
+   "h": 16
+  },
+  "resource_discard_pile": {
+   "x": 2,
+   "y": 38,
+   "w": 16,
+   "h": 16
+  },
+  "resource_draw_pile": {
+   "x": 20,
+   "y": 38,
+   "w": 16,
+   "h": 16
+  },
+  "resource_energy": {
+   "x": 38,
+   "y": 38,
+   "w": 16,
+   "h": 16
+  },
+  "resource_gold": {
+   "x": 56,
+   "y": 38,
+   "w": 16,
+   "h": 16
+  },
+  "resource_relic": {
+   "x": 74,
+   "y": 38,
+   "w": 16,
+   "h": 16
+  },
+  "status_block": {
+   "x": 92,
+   "y": 38,
+   "w": 16,
+   "h": 16
+  },
+  "status_burn": {
+   "x": 2,
+   "y": 56,
+   "w": 16,
+   "h": 16
+  },
+  "status_heat": {
+   "x": 20,
+   "y": 56,
+   "w": 16,
+   "h": 16
+  },
+  "status_poison": {
+   "x": 38,
+   "y": 56,
+   "w": 16,
+   "h": 16
+  },
+  "status_strength": {
+   "x": 56,
+   "y": 56,
+   "w": 16,
+   "h": 16
+  },
+  "status_vulnerable": {
+   "x": 74,
+   "y": 56,
+   "w": 16,
+   "h": 16
+  },
+  "status_weak": {
+   "x": 92,
+   "y": 56,
+   "w": 16,
+   "h": 16
+  }
+ }
+}

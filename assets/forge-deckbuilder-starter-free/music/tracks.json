@@ -1,0 +1,11 @@
+[
+ {
+  "file": "map_embers",
+  "title": "Embers on the Road",
+  "use": "map / menu",
+  "bpm": 96,
+  "bars": 16,
+  "seconds": 40.0,
+  "loops": true
+ }
+]
