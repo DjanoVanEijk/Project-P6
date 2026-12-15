@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "PixelFont";
+  src: url("./assets/pixel-font/pixel-font.ttf") format("truetype");
+}
+
+body {
+  font-family: "PixelFont", sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+.start-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background-image: url("./assets/Backgrounds/Free Pixel Art Forest/Preview/Background.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.start-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+}
+
+.logo{
+  margin: 0;
+  color: #ffffff;
+  font-size: 5rem;
+}
+
+.start-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu-button {
+  width: 192px;
+  height: 96px;
+  padding: 0;
+  border: 0;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px #222;
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  image-rendering: pixelated;
+  cursor: pointer;
+}
+
+.menu-button {
+  background-image: url("./assets/UserInterface/Slopbot-Pixel-Quest-UI-Kit-Vol3/buttons/button_blue_normal_32x16.png");
+}
+
+.menu-button:hover,
+.menu-button:focus-visible {
+  background-image: url("./assets/UserInterface/Slopbot-Pixel-Quest-UI-Kit-Vol3/buttons/button_blue_hover_32x16.png");
+}
+
+.menu-button:active {
+  background-image: url("./assets/UserInterface/Slopbot-Pixel-Quest-UI-Kit-Vol3/buttons/button_blue_pressed_32x16.png");
+}
+
