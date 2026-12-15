@@ -9,12 +9,6 @@ const StartScreen = () => {
           <button className="menu-button" type="button">
             Start
           </button>
-          <button className="menu-button" type="button">
-            Opties
-          </button>
-          <button className="menu-button" type="button">
-            Credits
-          </button>
         </nav>
       </div>
     </main>
